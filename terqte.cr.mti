@@ -1,0 +1,43 @@
+/home1/BPRN24/BokkaCS/UART_project/DESIGN_UART/test/uart_16550.v {1 {vlog -work work -vopt -stats=none /home1/BPRN24/BokkaCS/UART_project/DESIGN_UART/test/uart_16550.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module uart_16550
+
+Top level modules:
+	uart_16550
+
+} {} {}} /home1/BPRN24/BokkaCS/UART_project/DESIGN_UART/test/tx.v {1 {vlog -work work -vopt -stats=none /home1/BPRN24/BokkaCS/UART_project/DESIGN_UART/test/tx.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module uart_tx
+
+Top level modules:
+	uart_tx
+
+} {} {}} /home1/BPRN24/BokkaCS/UART_project/DESIGN_UART/test/uart_16550_tb.v {1 {vlog -work work -vopt -stats=none /home1/BPRN24/BokkaCS/UART_project/DESIGN_UART/test/uart_16550_tb.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module uart_16550_tb
+
+Top level modules:
+	uart_16550_tb
+
+} {} {}} /home1/BPRN24/BokkaCS/UART_project/DESIGN_UART/test/rx.v {1 {vlog -work work -vopt -stats=none /home1/BPRN24/BokkaCS/UART_project/DESIGN_UART/test/rx.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module uart_rx
+
+Top level modules:
+	uart_rx
+
+} {} {}} /home1/BPRN24/BokkaCS/UART_project/DESIGN_UART/test/uart_register_file.v {1 {vlog -work work -vopt -stats=none /home1/BPRN24/BokkaCS/UART_project/DESIGN_UART/test/uart_register_file.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module uart_register_file
+
+Top level modules:
+	uart_register_file
+
+} {} {}} /home1/BPRN24/BokkaCS/UART_project/DESIGN_UART/test/uart_fifo.v {1 {vlog -work work -vopt -stats=none /home1/BPRN24/BokkaCS/UART_project/DESIGN_UART/test/uart_fifo.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module uart_fifo
+
+Top level modules:
+	uart_fifo
+
+} {} {}}
